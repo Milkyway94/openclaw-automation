@@ -1,0 +1,65 @@
+# ================================================
+# Multi-Project Automation Config - EXAMPLE
+# ================================================
+# Copy this file to projects.yaml and fill in your credentials
+# projects.yaml is gitignored for security
+
+# Shared Bot Configuration
+bot:
+  token: "YOUR_TELEGRAM_BOT_TOKEN"
+  name: "Your Bot Name"
+
+# Projects
+projects:
+  # ============================================
+  # Example Project
+  # ============================================
+  example_project:
+    enabled: true
+    name: "Example Project Name"
+    
+    # Telegram Configuration
+    telegram:
+      chat_id: "-100XXXXXXXXXXX"  # Your Telegram chat ID
+      topics:
+        general: null          # Main chat (no topic)
+        daily_meeting: 7       # Daily standup reports topic ID
+        pull_request: 59       # GitHub PR notifications topic ID
+        jira_report: 77        # Jira sprint reports topic ID
+    
+    # Jira Configuration
+    jira:
+      enabled: true
+      url: "https://jira.yourcompany.com"
+      username: "your_jira_username"
+      password: "your_jira_password"  # Keep this secret!
+      board_id: "85"
+      project_key: "PROJECTKEY"
+    
+    # GitHub Configuration
+    github:
+      enabled: true
+      repo: "YOUR_ORG/YOUR_REPO"
+      webhook_secret: "your_webhook_secret"  # Optional
+    
+    # Schedule Configuration
+    schedule:
+      daily_standup:
+        enabled: true
+        cron: "40 8 * * 1-5"   # 8:40 AM Mon-Fri
+        timezone: "Asia/Bangkok"
+        webform_url: "https://your-standup-form.com"
+      
+      jira_report:
+        enabled: true
+        cron: "50 8 * * *"      # 8:50 AM Daily
+        timezone: "Asia/Bangkok"
+    
+    # Team Members
+    team:
+      - name: "Team Member Name"
+        username: "@telegram_username"
+        role: "Role"
+        gender: "male"  # or "female"
+
+# Add more projects as needed...

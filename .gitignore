@@ -1,0 +1,44 @@
+# Credentials & Secrets
+credentials.json
+token.json
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+gmail_env/
+venv/
+env/
+
+# Node modules
+node_modules/
+
+# Logs
+*.log
+*.out
+cloudflared.log
+localtunnel.log
+standup_bot.log
+standup_listener.log
+webhook.log
+webhook_flask.log
+
+# Temporary files
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# Memory (optional - giữ lại nếu muốn backup)
+# memory/
+
+# Local development
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+projects.yaml
